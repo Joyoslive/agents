@@ -21,3 +21,9 @@ Iterate directly over identifiers or property access. Name transformed collectio
 ## Function placement
 
 Place the main function or entry point first, followed by functions from higher-level orchestration to lower-level details.
+
+## Dependency wiring
+
+Read configuration and choose services at the application entry point or the
+parent that assembles the feature. Pass dependencies through props, function
+parameters, or constructor arguments.
